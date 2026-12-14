@@ -9,7 +9,7 @@ init: false
 arch:
   - aarch64
 
-image: ghcr.io/cobustaljaard/{arch}-kindle-dashboard-bridge
+image: ghcr.io/cobustaljaard/{arch}-kindle-dashboard-bridge:1.0.0
 
 ports:
   8088/tcp: 8088
