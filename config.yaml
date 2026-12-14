@@ -1,0 +1,24 @@
+name: Kindle Dashboard Bridge
+version: "1.0.0"
+slug: kindle_dashboard_bridge
+description: Lightweight HTTP bridge for a Kindle e-ink dashboard
+url: https://github.com/CobusTaljaard/kindle-dashboard-bridge
+startup: application
+boot: auto
+init: false
+arch:
+  - aarch64
+
+image: ghcr.io/cobustaljaard/{arch}-kindle-dashboard-bridge
+
+ports:
+  8088/tcp: 8088
+
+ports_description:
+  8088/tcp: Local HTTP access for the Kindle dashboard
+
+options:
+  image_url: "https://10.148.1.120:8123/api/eink_dashboard/01M95STXY327K10D336X9QSMQE/image.png"
+
+schema:
+  image_url: url
